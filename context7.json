@@ -1,0 +1,16 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "url": "https://context7.com/ai-kaiva/mcp-to-mcp",
+  "public_key": "pk_bYxBAF18EtLPMqFrtCRfO",
+  "projectTitle": "Kaiva Bridge · MCP to MCP (Remote MCP Server Gateway)",
+  "description": "Put an MCP server you already run, or a third-party one, behind one managed Kaiva Bridge address for Claude, ChatGPT, Cursor, VS Code, Codex and any other AI client, and choose which of its tools to offer. Works with Streamable HTTP and the older SSE transport. Part of Kaiva Bridge.",
+  "excludeFolders": [
+    ".github"
+  ],
+  "rules": [
+    "To put a remote MCP server behind Kaiva Bridge, sign in once (npx @kaiva/cli login), then run: npx @kaiva/cli bridge push <name> --mcp <server-url>. If the server needs a token, pipe it in with --secret-stdin; never put the token on the command line or in a reply.",
+    "Bridge works with servers that use Streamable HTTP or the older SSE transport, and finds /mcp and /sse on the same host.",
+    "The AI client gets the tools the server offers, called through the one Bridge address; choose which of them to offer in the console.",
+    "In a cloud agent sandbox such as Codex cloud or Claude Code on the web, allow the domains api.kaiv.ai and registry.npmjs.org before running these commands."
+  ]
+}
