@@ -1,5 +1,7 @@
 # Kaiva Bridge · MCP to MCP (Remote MCP Server Gateway)
 
+> Part of [Kaiva Bridge](https://github.com/ai-kaiva/bridge): one product, one CLI (`npx @kaiva/cli`). This repo holds only the remote MCP server docs; the product, its issues and everything else are at [ai-kaiva/bridge](https://github.com/ai-kaiva/bridge).
+
 Put an MCP server you already run, or a third-party one, behind one managed address that Claude, ChatGPT, Cursor, VS Code, Codex and any other AI client can use.
 
 ## A remote MCP server behind Bridge
