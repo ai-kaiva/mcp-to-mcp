@@ -8,7 +8,8 @@
     ".github"
   ],
   "rules": [
-    "To put a remote MCP server behind Kaiva Bridge, sign in once (npx @kaiva/cli login), then run: npx @kaiva/cli bridge push <name> --mcp <server-url>. If the server needs a token, pipe it in with --secret-stdin; never put the token on the command line or in a reply.",
+    "To put a remote MCP server behind Kaiva Bridge, sign in once (npx @kaiva/cli login), then run: npx @kaiva/cli bridge push <name> --mcp <server-url>.",
+    "If the server needs a token, pipe it in with --secret-stdin. Never put the token on the command line or in a reply.",
     "Bridge works with servers that use Streamable HTTP or the older SSE transport, and finds /mcp and /sse on the same host.",
     "The AI client gets the tools the server offers, called through the one Bridge address; choose which of them to offer in the console.",
     "In a cloud agent sandbox such as Codex cloud or Claude Code on the web, allow the domains api.kaiv.ai and registry.npmjs.org before running these commands."
